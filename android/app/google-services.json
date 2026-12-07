@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "370707143466",
+    "project_id": "labexam2-parondo",
+    "storage_bucket": "labexam2-parondo.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:370707143466:android:a48d98ac1a1e8c97609c53",
+        "android_client_info": {
+          "package_name": "com.example.labexam2_parondo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBVtIIScdPrggPUCgR-Dpr5PRP88DOlGDw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
